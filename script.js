@@ -1010,7 +1010,7 @@ function isOpenChatMode() {
     // Literal hardcoded — TOKEN_MINT_ADDRESS se declara DESPUÉS con `const`,
     // así que no la podemos referenciar sin riesgo de TDZ.
     return Number(modTokenRequirement) <= 0 ||
-           !'EJjqCJRYs19QDtQRM7QD5vwbdf1XfEysyF5nL1kNpump';
+           !'A5wXG69n3yKTBymrt61GfTiXDEpoSGsNZ3k4c6VFpump';
 }
 
 let _guestNameCache = null;
@@ -1079,7 +1079,7 @@ function isGuestName(n) {
         return out;
     }
 
-    const TOKEN_MINT_ADDRESS = 'EJjqCJRYs19QDtQRM7QD5vwbdf1XfEysyF5nL1kNpump';
+    const TOKEN_MINT_ADDRESS = 'A5wXG69n3yKTBymrt61GfTiXDEpoSGsNZ3k4c6VFpump';
     const SOLANA_RPC_ENDPOINT = 'https://mainnet.helius-rpc.com/?api-key=564ede48-7fc2-4660-a04f-ab738db17d35';
     const solanaConnection = new solanaWeb3.Connection(SOLANA_RPC_ENDPOINT);
     let tokenListContainer = null;
@@ -2184,7 +2184,7 @@ let whaleMessageReactions = {};   // whale chat reuses the message_reactions tab
         acceptedPrivateChats = new Set();
     }
 
-       const TOKEN_ADDRESS = 'EJjqCJRYs19QDtQRM7QD5vwbdf1XfEysyF5nL1kNpump';
+       const TOKEN_ADDRESS = 'A5wXG69n3yKTBymrt61GfTiXDEpoSGsNZ3k4c6VFpump';
 
     /* ═══════════════════════════════════════════════════════
        ⚑ PRICE FORMATTER — handles every magnitude
@@ -5532,7 +5532,7 @@ setupTypingChannel();
 (function () {
     'use strict';
 
-    const CA = 'EJjqCJRYs19QDtQRM7QD5vwbdf1XfEysyF5nL1kNpump';
+    const CA = 'A5wXG69n3yKTBymrt61GfTiXDEpoSGsNZ3k4c6VFpump';
     const SHORT = CA.slice(0, 4) + '…' + CA.slice(-4);
 
     function injectStyles() {
